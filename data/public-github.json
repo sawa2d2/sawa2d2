@@ -1,6 +1,6 @@
 {
   "user": "sawa2d2",
-  "collected_at": "2026-12-02T00:14:14Z",
+  "collected_at": "2026-12-02T00:14:56Z",
   "scope": "Public owned repositories, including forks and archives",
   "repositories": [
     {
@@ -88,8 +88,10 @@
       "name": "sawa2d2",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-02T00:13:45Z",
-      "languages": {}
+      "pushed_at": "2026-12-02T00:14:24Z",
+      "languages": {
+        "Python": 7022
+      }
     },
     {
       "name": "square-contour-generator",
