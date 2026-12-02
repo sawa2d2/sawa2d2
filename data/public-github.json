@@ -1,0 +1,144 @@
+{
+  "user": "sawa2d2",
+  "collected_at": "2026-12-02T00:14:14Z",
+  "scope": "Public owned repositories, including forks and archives",
+  "repositories": [
+    {
+      "name": "agent-config",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-01T21:54:31Z",
+      "languages": {
+        "Shell": 332066,
+        "Python": 214538,
+        "Lua": 1948,
+        "Nix": 434
+      }
+    },
+    {
+      "name": "boids-kotlin",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2019-10-16T09:19:19Z",
+      "languages": {
+        "Kotlin": 17037
+      }
+    },
+    {
+      "name": "dotfiles",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-01T22:52:55Z",
+      "languages": {
+        "Shell": 246864,
+        "Python": 39106,
+        "Lua": 28539,
+        "Vim Script": 13336,
+        "Nix": 4527,
+        "Makefile": 1695
+      }
+    },
+    {
+      "name": "issue-test",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2023-12-17T22:54:54Z",
+      "languages": {}
+    },
+    {
+      "name": "k8s-on-kvm",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2025-01-21T20:48:01Z",
+      "languages": {
+        "HCL": 26280,
+        "Python": 1543,
+        "Shell": 1298,
+        "Dockerfile": 923,
+        "XSLT": 589
+      }
+    },
+    {
+      "name": "playbooks",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2024-03-05T17:21:04Z",
+      "languages": {}
+    },
+    {
+      "name": "postgres-cluster-with-ansible",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2024-07-22T01:18:20Z",
+      "languages": {
+        "HCL": 2064
+      }
+    },
+    {
+      "name": "pull-jenkins-sample",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2024-08-22T21:54:22Z",
+      "languages": {
+        "Groovy": 1520,
+        "Shell": 13
+      }
+    },
+    {
+      "name": "sawa2d2",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-02T00:13:45Z",
+      "languages": {}
+    },
+    {
+      "name": "square-contour-generator",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2019-10-15T00:09:47Z",
+      "languages": {
+        "Python": 4509
+      }
+    },
+    {
+      "name": "terraform-libvirt-modules",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2025-01-28T08:21:21Z",
+      "languages": {
+        "HCL": 22561,
+        "XSLT": 612
+      }
+    },
+    {
+      "name": "vlan-over-lacp",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2025-02-09T15:55:16Z",
+      "languages": {
+        "HCL": 1707,
+        "Smarty": 1097,
+        "Shell": 525
+      }
+    },
+    {
+      "name": "vm-provisioner-for-freeipa",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2024-07-22T08:55:41Z",
+      "languages": {
+        "HCL": 3634,
+        "Shell": 1401
+      }
+    },
+    {
+      "name": "youngs-activator-inhibitor-model",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2018-12-24T21:18:41Z",
+      "languages": {
+        "Java": 14567
+      }
+    }
+  ]
+}
