@@ -1,17 +1,17 @@
 {
   "user": "sawa2d2",
-  "collected_at": "2026-12-17T10:11:38Z",
+  "collected_at": "2026-12-18T09:53:30Z",
   "scope": "Public owned repositories, including forks and archives",
   "repositories": [
     {
       "name": "agent-config",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-16T16:39:04Z",
+      "pushed_at": "2026-12-17T12:09:09Z",
       "languages": {
-        "Python": 1263504,
+        "Python": 1282377,
         "Lua": 601203,
-        "Shell": 383820,
+        "Shell": 384848,
         "JavaScript": 24647,
         "HTML": 1183,
         "CSS": 1115,
@@ -31,12 +31,12 @@
       "name": "dotfiles",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-16T06:54:32Z",
+      "pushed_at": "2026-12-18T07:21:45Z",
       "languages": {
-        "Shell": 392148,
+        "Shell": 392761,
         "Python": 174143,
         "Lua": 33599,
-        "Vim Script": 13441,
+        "Vim Script": 13747,
         "Nix": 4620,
         "Makefile": 1695
       }
@@ -91,7 +91,7 @@
       "name": "sawa2d2",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-16T14:38:48Z",
+      "pushed_at": "2026-12-17T10:11:39Z",
       "languages": {
         "Python": 7022
       }
