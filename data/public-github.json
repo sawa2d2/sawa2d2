@@ -1,16 +1,16 @@
 {
   "user": "sawa2d2",
-  "collected_at": "2026-12-24T10:44:15Z",
+  "collected_at": "2026-12-25T10:52:30Z",
   "scope": "Public owned repositories, including forks and archives",
   "repositories": [
     {
       "name": "agent-config",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-23T12:51:04Z",
+      "pushed_at": "2026-12-25T03:07:29Z",
       "languages": {
-        "Python": 1437052,
-        "Lua": 619048,
+        "Python": 1441987,
+        "Lua": 620887,
         "Shell": 391275,
         "JavaScript": 24647,
         "HTML": 1183,
@@ -91,7 +91,7 @@
       "name": "sawa2d2",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-23T10:32:01Z",
+      "pushed_at": "2026-12-24T10:44:16Z",
       "languages": {
         "Python": 7022
       }
@@ -103,6 +103,18 @@
       "pushed_at": "2019-10-15T00:09:47Z",
       "languages": {
         "Python": 4509
+      }
+    },
+    {
+      "name": "swarm-territorial-model",
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-24T14:23:14Z",
+      "languages": {
+        "Java": 55622,
+        "Python": 4225,
+        "Batchfile": 539,
+        "METAFONT": 45
       }
     },
     {
@@ -139,9 +151,9 @@
       "name": "youngs-activator-inhibitor-model",
       "fork": false,
       "archived": false,
-      "pushed_at": "2018-12-24T21:18:41Z",
+      "pushed_at": "2026-12-24T17:55:59Z",
       "languages": {
-        "Java": 14567
+        "Java": 12978
       }
     }
   ]
