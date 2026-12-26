@@ -1,6 +1,6 @@
 {
   "user": "sawa2d2",
-  "collected_at": "2026-12-25T10:52:30Z",
+  "collected_at": "2026-12-26T10:22:56Z",
   "scope": "Public owned repositories, including forks and archives",
   "repositories": [
     {
@@ -91,7 +91,7 @@
       "name": "sawa2d2",
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-24T10:44:16Z",
+      "pushed_at": "2026-12-25T10:52:31Z",
       "languages": {
         "Python": 7022
       }
@@ -103,18 +103,6 @@
       "pushed_at": "2019-10-15T00:09:47Z",
       "languages": {
         "Python": 4509
-      }
-    },
-    {
-      "name": "swarm-territorial-model",
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-12-24T14:23:14Z",
-      "languages": {
-        "Java": 55622,
-        "Python": 4225,
-        "Batchfile": 539,
-        "METAFONT": 45
       }
     },
     {
